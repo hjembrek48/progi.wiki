@@ -1,7 +1,8 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 |                       |         |            |
+|  0.1 | Pisanje Home  | Hrvoje Jembrek | 20.10.2025. |
+| 0.2  | Pisanje opisa projektnog zadatka | Marko Fuček | 30.10.2025. |
+|  0.3 | Napravljen predložak + footer + promjene na Home | Matko Balala | 30.10.2025. |
 |      |                       |         |            |
 
 
