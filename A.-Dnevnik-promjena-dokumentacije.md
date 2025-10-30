@@ -1,14 +1,16 @@
-Kontinuirano osvježavanje
-Popisati sve reference i literaturu koja je pomogla pri ostvarivanju projekta.
-1. Programsko inženjerstvo, FER ZEMRIS, http://www.fer.hr/predmet/proinz
-2. I. Sommerville, ”Software engineering”, 8th ed, Addison Wesley, 2007.
-3. T.C.Lethbridge, R.Langaniere, ”Object-Oriented Software Engineering”, 2nd
-ed. McGraw-Hill, 2005.
-4. I. Marsic, Software engineering book“, Department of Electrical and Computer
-Engineering, Rutgers University, http://www.ece.rutgers.edu/˜marsic/
-books/SE
-5. The Unified Modeling Language, https://www.uml-diagrams.org/
-6. Astah Community, http://astah.net/editions/uml-new
+| Rev. | Opis promjene/dodatka | Autori  | Datum      |
+| ---- |:--------------------- |:------- |:---------- |
+|  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
+|  0.2 |                       |         |            |
+|      |                       |         |            |
+
+
+* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
+
+> Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
+>
+> Zašto? Olakšano praćenje ključnim dionicima. 
+>
 
 > Predložak temeljen na wiki materijalima projekta [Programsko inženjerstvo](https://github.com/VladoSruk/Programsko-inzenjerstvo/wiki)
  autora Vlado Sruk, pod licencom CC BY-NC-SA 4.0.
