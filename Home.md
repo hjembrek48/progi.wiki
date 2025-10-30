@@ -1,7 +1,14 @@
-# **PROGI - GRUPA 4.4, ak. godina 2025./2026.**
+# **Programsko inženjesrtvo ak.god 2025./2026.**
+## Sveučilište u Zagrebu
+## Fakultet elektrotehnike i računarstva
 # Play Trade
-***
-## Članovi tima:
+Tim: TG04.4
+
+CodeCartel
+
+Nastavnik: Vlado Sruk
+
+Članovi tima:
 - Hrvoje Jembrek (voditelj)
 - Fran Račić
 - Andrej Pavić
