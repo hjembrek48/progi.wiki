@@ -1,10 +1,16 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Pisanje Home  | Hrvoje Jembrek | 20.10.2025. |
+| 0.1  | Pisanje Home  | Hrvoje Jembrek | 20.10.2025. |
 | 0.2  | Pisanje opisa projektnog zadatka | Marko Fuček | 30.10.2025. |
-|  0.3 | Napravljen predložak + footer + promjene na Home | Matko Balala | 30.10.2025. |
-|      |                       |         |            |
-
+| 0.3  | Napravljen predložak + footer + promjene na Home | Matko Balala | 30.10.2025. |
+| 0.4  | Nadodan odlomak u Opis projektnog zadatka | Matko Balala | 30.10.2025. |
+| 0.5  |  |  |  |
+| 0.6  |  |  |  |
+| 0.7  |  |  |  |
+| 0.8  |  |  |  |
+| 0.9  |  |  |  |
+| 1.0  |  |  |  |
+| 1.1  |  |  |  |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
