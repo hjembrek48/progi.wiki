@@ -4,7 +4,7 @@
 | 1.1  | Pisanje opisa projektnog zadatka | Marko Fuček | 30.10.2025. |
 | 0.2  | Napravljen predložak + footer + promjene na Home | Matko Balala | 30.10.2025. |
 | 1.2  | Nadodan odlomak u Opis projektnog zadatka | Matko Balala | 30.10.2025. |
-|   |  |  |  |
+| 2.1  | Dodani su funkcijski zahtjevi u većinskom dijelu. | Marko Fuček | 4.11.2025. |
 |   |  |  |  |
 |   |  |  |  |
 |   |  |  |  |
