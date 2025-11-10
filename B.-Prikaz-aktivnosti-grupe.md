@@ -1,31 +1,37 @@
-TO DO 
-
 #Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
 
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+* Datum: 15. listopada 2025.
+* Prisustvovali: Andrej Pavić, Hrvoje Jembrek, Fran Račić, Matko Balala, Lovro Priselec, Marko Fuček
+* Teme sastanka: kreiranje grupe na WhatsAppu, razgovor o planovima i očekivanjima o projektu
+
+2. sastanak (grupni WhatsApp poziv)
+* Datum: 17. listopada 2025.
+* Prisustvovali: Andrej Pavić, Hrvoje Jembrek, Fran Račić, Matko Balala, Lovro Priselec, Marko Fuček, Nikola Lip-Nojković
+* Teme sastanka: dijeljenje literature i materijala, raspodijela članova po poslovima, određivanje prvih rokova za dodijeljene poslove
+
+3. sastanak
+* Datum: 21. listopada 2025.
+* Prisustvovali: Andrej Pavić, Matko Balala, Marko Fuček, Nikola Lip-Nojković
+* Teme sastanka: dogovor članova tima koji rade na frontendu oko detaljnije raspodijele zadataka
+
+4. sastanak (grupni WhatsApp poziv)
+* Datum: 8. studenoga 2025.
+* Prisustvovali: Hrvoje Jembrek, Fran Račić, Lovro Priselec
+* Teme sastanka: kratki razgovor članova tima koji su zaduženi za backend, dogovor o pisanju dokumentacije i plan pokretanja aplikacije
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+
+| Aktivnost |  Datum početka  |  Datum završetka  | Trajanje |
+|-----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------|
+| Uspostava GitHuba |  10. 10. 2025. |  11. 10. 2025. | 1 dan |
+| Organizacija tima |  12. 10. 2025. |  17. 10. 2025. | 5 dana |
+| Analiza zadataka i materijala | 12. 10. 2025. | 17. 10. 2025. | 5 dana |
+| Postavljanje temelja backenda za daljnji razvoj | 25. 10. 2025. | 29.10. 2025. | 4 dana |
+| Postavljanje temelja frontenda za daljnji razvoj | 26. 10. 2025.| 29.10. 2025. | 3 dana|
+| Pisanje dokumentacije prije prve predaje | 14. 10. 2025. | 13. 10. 2025. | 32 dana |
+
+
 
 # Tablica aktivnosti
 
