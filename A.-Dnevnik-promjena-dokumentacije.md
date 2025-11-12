@@ -8,9 +8,9 @@
 | 2.2  | Dopunjeni su funkcijski zahtjevi, dodani su nefunkcijski zahtjevi i dionici. | Marko Fuček | 4.11.2025. |
 | 2.3  | Dodan još jedan funkcijski zahtjev. | Marko Fuček | 9.11.2025. |
 | 3.1  | Napisani su obrasci uporabe. | Marko Fuček | 9.11.2025. |
+| 4.1  | Stil arhitekture | Lovro Priselec | 10.11.2025. |
 | 3.2  | Izrada i opis sekvencijalnih dijagrama (4) | Marko Fuček | 11.11.2025. |
 | 3.3  | Izrada i opis sekvencijalnih dijagrama (2) | Matko Balala | 11.11.2025. |
-| 4.1  | Stil arhitekture | Lovro Priselec | 10.11.2025. |
 |   |  |  |  |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
