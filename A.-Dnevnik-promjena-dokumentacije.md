@@ -10,6 +10,7 @@
 | 3.1  | Napisani su obrasci uporabe. | Marko Fuček | 9.11.2025. |
 | 3.2  | Izrada i opis sekvencijalnih dijagrama (4) | Marko Fuček | 11.11.2025. |
 | 3.3  | Izrada i opis sekvencijalnih dijagrama (2) | Matko Balala | 11.11.2025. |
+| 4.1  | Stil arhitekture | Lovro Priselec | 10.11.2025. |
 |   |  |  |  |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
