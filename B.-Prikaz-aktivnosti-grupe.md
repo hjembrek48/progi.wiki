@@ -10,10 +10,10 @@
 * Prisustvovali: Andrej Pavić, Hrvoje Jembrek, Fran Račić, Matko Balala, Lovro Priselec, Marko Fuček, Nikola Lip-Nojković
 * Teme sastanka: dijeljenje literature i materijala, raspodijela članova po poslovima, određivanje prvih rokova za dodijeljene poslove
 
-3. sastanak
-* Datum: 21. listopada 2025.
+3. sastanak (sastanak uživo)
+* Datum: 28. listopada 2025.
 * Prisustvovali: Andrej Pavić, Matko Balala, Marko Fuček, Nikola Lip-Nojković
-* Teme sastanka: dogovor članova tima koji rade na frontendu oko detaljnije raspodijele zadataka
+* Teme sastanka: dogovor članova tima koji rade na frontendu oko detaljnije raspodijele zadataka te izgleda stranica i komponenata
 
 4. sastanak (grupni WhatsApp poziv)
 * Datum: 8. studenoga 2025.
@@ -23,7 +23,7 @@
 # Plan rada
 
 | Aktivnost |  Datum početka  |  Datum završetka  | Trajanje |
-|-----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------|
+|-----------|-----------------|-------------------|----------|
 | Uspostava GitHuba |  10. 10. 2025. |  11. 10. 2025. | 1 dan |
 | Organizacija tima |  12. 10. 2025. |  17. 10. 2025. | 5 dana |
 | Analiza zadataka i materijala | 12. 10. 2025. | 17. 10. 2025. | 5 dana |
@@ -42,14 +42,15 @@
 |-----|-----|-----|-----|-----|-----|-----|-----|
 | Uspostava GitHuba | 1 |  | | | | | |
 | Opis projektnog zadatka | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
-| Rad na frontendu |  |  | | | | | |
+| Rad na frontendu |  |  | | | 20 | | |
 | Rad na backendu | 18 |  | | | | | |
-| Pisanje dokumentacije | 2 |  | | | | | |
+| Pisanje dokumentacije | 2 |  | | 7 | 10 | | |
 | Inicijalizranje baze podataka |  |  | | | | | |
 | Dijagram razreda |  |  | | | | | |
 | Dijagram stanja |  |  | | | | | |
 | Dijagram aktivnosti |  |  | | | | | |
 | Dijagram komponenti |  |  | | | | | |
+| Sekvencijski dijagrami |  |  | | 7 | 7 | | |
 | Testiranje | 5 |  | | | | | |
 | Pokretanje | 4 |  | | | | | |
 | Sastanci | 6 |  | | | | | |
