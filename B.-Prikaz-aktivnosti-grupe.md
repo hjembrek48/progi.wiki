@@ -29,43 +29,30 @@
 | Analiza zadataka i materijala | 12. 10. 2025. | 17. 10. 2025. | 5 dana |
 | Postavljanje temelja backenda za daljnji razvoj | 25. 10. 2025. | 29.10. 2025. | 4 dana |
 | Postavljanje temelja frontenda za daljnji razvoj | 26. 10. 2025.| 29.10. 2025. | 3 dana|
-| Pisanje dokumentacije prije prve predaje | 14. 10. 2025. | 13. 10. 2025. | 32 dana |
+| Dovršavanje frontenda i backenda za prvu predaju | 29. 10. 2025. | 10. 11. 2025. | 12 dana |
+| Puštanje aplikacije u pogon | 10. 11. 2025. | 11. 11. 2025. | 1 dan |
+| Pisanje dokumentacije prije prve predaje | 14. 10. 2025. | 13. 11. 2025. | 32 dana |
+
 
 
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+| Aktivnost | H. Jembrek | A. Pavić | F. Račić | M. Balala | M. Fuček | L. Priselec | N. Lip-Nojković |
+|-----|-----|-----|-----|-----|-----|-----|-----|
+| Uspostava GitHuba | 1 |  | | | | | |
+| Opis projektnog zadatka | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
+| Rad na frontendu |  |  | | | | | |
+| Rad na backendu | 18 |  | | | | | |
+| Pisanje dokumentacije | 2 |  | | | | | |
+| Inicijalizranje baze podataka |  |  | | | | | |
+| Dijagram razreda |  |  | | | | | |
+| Dijagram stanja |  |  | | | | | |
+| Dijagram aktivnosti |  |  | | | | | |
+| Dijagram komponenti |  |  | | | | | |
+| Testiranje | 5 |  | | | | | |
+| Pokretanje | 4 |  | | | | | |
+| Sastanci | 6 |  | | | | | |
 
 
 # Dijagram pregleda promjena 
@@ -77,9 +64,25 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+* **Opis izazova:**
+
+   1.) Stjecanje vještina potrebnih za izvršavanje projekta
+
+   2.) Organizacija vremena
+
+   3.) Pravedna raspodijela poslova
+
+   4.) Međusobna komunikacija i surađivanje
+
+* **Rješenja:**
+
+   1.) Korištenje predložene literature i ostalih izvora
+
+   2.) Postavljanje rokova za svaku komponentu projekta
+
+   3.) Dodjeljivanje zadataka u skladu s vještinama i već stjeknutim znanjem svakog člana
+
+   4.) Kreiranje WhatsApp grupe za lakšu komunikaciju, povremeni sastanci za kvalitetnije dogovore
 
 > Predložak temeljen na wiki materijalima projekta [Programsko inženjerstvo](https://github.com/VladoSruk/Programsko-inzenjerstvo/wiki)
  autora Vlado Sruk, pod licencom CC BY-NC-SA 4.0.
