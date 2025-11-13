@@ -53,7 +53,7 @@
 | Sekvencijski dijagrami |  |  | | 7 | 7 | | |
 | Testiranje | 5 |  | | | | | |
 | Pokretanje | 4 |  | | | | | |
-| Sastanci | 6 |  | | | | | |
+| Sastanci | 6 |  | | 3 | 3 | | |
 
 
 # Dijagram pregleda promjena 
