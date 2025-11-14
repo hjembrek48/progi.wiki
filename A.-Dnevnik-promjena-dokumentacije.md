@@ -13,7 +13,7 @@
 | 4.3  | Izrada i opis sekvencijalnih dijagrama (2) | Matko Balala | 11.11.2025. |
 | 4.4  | Zapis o aktivnosti članova i literaturi | Hrvoje Jembrek | 13.11.2025 |
 | 4.2  | Opisana arhitektura i dodani dijagrami za bazu podataka | Lovro Priselec | 13.11.2025. |
-
+| 4.2  | Opis arhitekture te opis tablica baze | Lovro Priselec | 14.11.2025. |
 
 > Predložak temeljen na wiki materijalima projekta [Programsko inženjerstvo](https://github.com/VladoSruk/Programsko-inzenjerstvo/wiki)
  autora Vlado Sruk, pod licencom CC BY-NC-SA 4.0.
