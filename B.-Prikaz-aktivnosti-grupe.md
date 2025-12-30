@@ -20,6 +20,11 @@
 * Prisustvovali: Hrvoje Jembrek, Fran Račić, Lovro Priselec
 * Teme sastanka: kratki razgovor članova tima koji su zaduženi za backend, dogovor o pisanju dokumentacije i plan pokretanja aplikacije
 
+5. sastanak (grupni WhatsApp poziv)
+* Datum: 15. prosinca 2025.
+* Prisustvovali: Hrvoje Jembrek, Fran Račić, Andrej Pavić, Marko Fuček, Matko Balala, Nikola Lip-Nojković
+* Teme sastanka: dogovori oko daljnjeg razvoja aplikacije nakon prve predaje.
+
 # Plan rada
 
 | Aktivnost |  Datum početka  |  Datum završetka  | Trajanje |
