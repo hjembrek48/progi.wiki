@@ -37,7 +37,12 @@
 | Dovršavanje frontenda i backenda za prvu predaju | 29. 10. 2025. | 10. 11. 2025. | 12 dana |
 | Puštanje aplikacije u pogon | 10. 11. 2025. | 11. 11. 2025. | 1 dan |
 | Pisanje dokumentacije prije prve predaje | 14. 10. 2025. | 13. 11. 2025. | 32 dana |
-
+| Dovršavanje profilne stranice | 28. 12. 2025. | 5. 1. 2026. | 8 dana |
+| Omogućavanje uređivanja profila | 7. 1. 2026. | 21. 1. 2026. | 14 dana |
+| Ispravljanje login buga | 8. 1. 2026 | 10. 1. 2026. | 2 dana |
+| Postavljanje S3 platforme za spremanje slika | 12. 1. 2026. | 13. 1. 2026. | 1 dan |
+| Omogućavanje razmjene igara | 13. 1. 2026. | 17.1. 2026. | 4 dana |
+| Pisanje dokumentacije prije završne predaje | 8. 1. 2026. | 23. 1. 2026. | 15 dana |
 
 
 
