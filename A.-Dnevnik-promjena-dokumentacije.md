@@ -14,8 +14,10 @@
 | 4.4  | Zapis o aktivnosti članova i literaturi                                                  | Hrvoje Jembrek | 13.11.2025  |
 | 4.2  | Opisana arhitektura i dodani dijagrami za bazu podataka                                  | Lovro Priselec | 13.11.2025. |
 | 4.2  | Opis arhitekture te opis tablica baze                                                    | Lovro Priselec | 14.11.2025. |
-| 4.3  | Implementacija API dokumentacije i dodavanje u 8.                                        | Fran Račić     | 29.12.2025. |
-| 4.4  | Promjene na poglavljima baze podataka (dodana ponuda) i ispitivanja (integracijski test) | Fran Račić     | 01.01.2026. |
+| 8  | Implementacija API dokumentacije i dodavanje u 8.                                        | |Fran Račić     | 29.12.2025. |
+| 4.2  | Promjene na poglavljima baze podataka (dodana ponuda) i ispitivanja (integracijski test) | Fran Račić     | 01.01.2026. |
+| 4.3 | Dodavanje dijagrama stanja i dijagrama aktivnosti |
+|Lovro Priselec | 12.01.2026. |
 
 > Predložak temeljen na wiki materijalima projekta [Programsko inženjerstvo](https://github.com/VladoSruk/Programsko-inzenjerstvo/wiki)
 > autora Vlado Sruk, pod licencom CC BY-NC-SA 4.0.
