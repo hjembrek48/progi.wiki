@@ -25,6 +25,11 @@
 * Prisustvovali: Hrvoje Jembrek, Fran Račić, Andrej Pavić, Marko Fuček, Matko Balala, Nikola Lip-Nojković
 * Teme sastanka: dogovori oko daljnjeg razvoja aplikacije nakon prve predaje.
 
+6. sastanak (grupni WhatsApp poziv)
+* Datum: 8. siječnja 2026.
+* Prisustvovali: Fran Račić, Andrej Pavić, Marko Fuček, Matko Balala, Lovro Priselec, Nikola Lip-Nojković
+* Teme sastanka: dogovor oko finalnih komponenata implementacije i rješavanje tehničkih poteškoća
+
 # Plan rada
 
 | Aktivnost |  Datum početka  |  Datum završetka  | Trajanje |
@@ -52,10 +57,10 @@
 |-----|-----|-----|-----|-----|-----|-----|-----|
 | Uspostava GitHuba | 1 |  | | | | | |
 | Opis projektnog zadatka | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
-| Rad na frontendu |  |  | | 40 | 20 | | |
+| Rad na frontendu |  |  | | 40 | 60 | | |
 | Rad na backendu | 18 |  | | 1 | | | |
 | Pisanje dokumentacije | 2 |  | | 9 | 12 | | |
-| Inicijalizranje baze podataka |  |  | | | | | |
+| Inicijaliziranje baze podataka |  |  | | | | | |
 | Dijagram razreda |  |  | | | | | |
 | Dijagram stanja |  |  | | | | | |
 | Dijagram aktivnosti |  |  | | | | | |
@@ -63,7 +68,7 @@
 | Sekvencijski dijagrami |  |  | | 7 | 7 | | |
 | Testiranje | 5 |  | | | | | |
 | Pokretanje | 4 |  | | | | | |
-| Sastanci | 6 |  | | 3 | 3 | | |
+| Sastanci | 6 |  | | 5 | 5 | | |
 
 
 # Dijagram pregleda promjena 
