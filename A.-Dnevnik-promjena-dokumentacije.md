@@ -18,5 +18,3 @@
 | 4.2  | Promjene na poglavljima baze podataka (dodana ponuda) i ispitivanja (integracijski test) | Fran Račić     | 01.01.2026. |
 | 4.3 | Dodavanje dijagrama stanja i dijagrama aktivnosti|Lovro Priselec | 12.01.2026. |
 | 7.1 | Dodane i opisane tehnologije za implementaciju aplikacije | Matko Balala | 23.01.2026. |
-> Predložak temeljen na wiki materijalima projekta [Programsko inženjerstvo](https://github.com/VladoSruk/Programsko-inzenjerstvo/wiki)
-> autora Vlado Sruk, pod licencom CC BY-NC-SA 4.0.
