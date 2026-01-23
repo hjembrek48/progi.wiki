@@ -58,17 +58,17 @@
 | Uspostava GitHuba | 1 |  | | | | | |
 | Opis projektnog zadatka | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
 | Rad na frontendu |  | 20 | | 40 | 60 | | 30 |
-| Rad na backendu | 38 |  | | 1 | | 20 | |
-| Pisanje dokumentacije | 4 | 15 | | 9 | 12 | 10 | 9 |
+| Rad na backendu | 38 |  | 25 | 1 | | 20 | |
+| Pisanje dokumentacije | 4 | 15 | 2 | 9 | 12 | 10 | 9 |
 | Inicijaliziranje baze podataka |  |  | | | | 3 | |
 | Dijagram razreda |  | 3 | | | | | |
 | Dijagram stanja |  |  | | | | 1 | |
 | Dijagram aktivnosti |  |  | | | 1 | | |
 | Dijagram komponenti |  | 2 | | | | | |
 | Sekvencijski dijagrami |  |  | | 7 | 7 | | |
-| Testiranje | 6 |  | | | | 3 | 10 |
+| Testiranje | 6 |  | 5 | | | 3 | 10 |
 | Pokretanje | 5 |  | | | | | |
-| Sastanci | 7 | 5 | | 5 | 5 | 5 | 5 |
+| Sastanci | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
 
 
 ![WhatsApp Image 2026-01-23 at 23 23 44](https://github.com/user-attachments/assets/e31500bd-3759-48ab-bb79-d4470cc387b6)
