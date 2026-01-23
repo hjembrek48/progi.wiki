@@ -58,17 +58,17 @@
 | Uspostava GitHuba | 1 |  | | | | | |
 | Opis projektnog zadatka | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
 | Rad na frontendu |  |  | | 40 | 60 | | |
-| Rad na backendu | 38 |  | | 1 | | | |
-| Pisanje dokumentacije | 4 |  | | 9 | 12 | | |
-| Inicijaliziranje baze podataka |  |  | | | | | |
+| Rad na backendu | 38 |  | | 1 | | 20 | |
+| Pisanje dokumentacije | 4 |  | | 9 | 12 | 10 | |
+| Inicijaliziranje baze podataka |  |  | | | | 3 | |
 | Dijagram razreda |  |  | | | | | |
-| Dijagram stanja |  |  | | | | | |
-| Dijagram aktivnosti |  |  | | | | | |
+| Dijagram stanja |  |  | | | | 1 | |
+| Dijagram aktivnosti |  |  | | | 1 | | |
 | Dijagram komponenti |  |  | | | | | |
 | Sekvencijski dijagrami |  |  | | 7 | 7 | | |
-| Testiranje | 6 |  | | | | | |
+| Testiranje | 6 |  | | | | 3 | |
 | Pokretanje | 5 |  | | | | | |
-| Sastanci | 7 |  | | 5 | 5 | | |
+| Sastanci | 7 |  | | 5 | 5 | 5 | |
 
 
 # Dijagram pregleda promjena 
