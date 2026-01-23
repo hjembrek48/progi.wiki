@@ -71,16 +71,10 @@
 | Sastanci | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
 
 
-![WhatsApp Image 2026-01-23 at 23 23 44](https://github.com/user-attachments/assets/e31500bd-3759-48ab-bb79-d4470cc387b6)
-
-
-
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+![WhatsApp Image 2026-01-23 at 23 23 44](https://github.com/user-attachments/assets/e31500bd-3759-48ab-bb79-d4470cc387b6)
+
 
 # Kjučni izazovi i rješenja
 
