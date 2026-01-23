@@ -52,9 +52,9 @@
 |-----|-----|-----|-----|-----|-----|-----|-----|
 | Uspostava GitHuba | 1 |  | | | | | |
 | Opis projektnog zadatka | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
-| Rad na frontendu |  |  | | | 20 | | |
-| Rad na backendu | 18 |  | | | | | |
-| Pisanje dokumentacije | 2 |  | | 7 | 10 | | |
+| Rad na frontendu |  |  | | 40 | 20 | | |
+| Rad na backendu | 18 |  | | 1 | | | |
+| Pisanje dokumentacije | 2 |  | | 9 | 12 | | |
 | Inicijalizranje baze podataka |  |  | | | | | |
 | Dijagram razreda |  |  | | | | | |
 | Dijagram stanja |  |  | | | | | |
@@ -94,6 +94,3 @@ na stavku Contributors.
    3.) Dodjeljivanje zadataka u skladu s vještinama i već stjeknutim znanjem svakog člana
 
    4.) Kreiranje WhatsApp grupe za lakšu komunikaciju, povremeni sastanci za kvalitetnije dogovore
-
-> Predložak temeljen na wiki materijalima projekta [Programsko inženjerstvo](https://github.com/VladoSruk/Programsko-inzenjerstvo/wiki)
- autora Vlado Sruk, pod licencom CC BY-NC-SA 4.0.
