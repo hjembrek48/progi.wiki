@@ -58,17 +58,17 @@
 | Uspostava GitHuba | 1 |  | | | | | |
 | Opis projektnog zadatka | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
 | Rad na frontendu |  |  | | 40 | 60 | | |
-| Rad na backendu | 18 |  | | 1 | | | |
-| Pisanje dokumentacije | 2 |  | | 9 | 12 | | |
+| Rad na backendu | 38 |  | | 1 | | | |
+| Pisanje dokumentacije | 4 |  | | 9 | 12 | | |
 | Inicijaliziranje baze podataka |  |  | | | | | |
 | Dijagram razreda |  |  | | | | | |
 | Dijagram stanja |  |  | | | | | |
 | Dijagram aktivnosti |  |  | | | | | |
 | Dijagram komponenti |  |  | | | | | |
 | Sekvencijski dijagrami |  |  | | 7 | 7 | | |
-| Testiranje | 5 |  | | | | | |
-| Pokretanje | 4 |  | | | | | |
-| Sastanci | 6 |  | | 5 | 5 | | |
+| Testiranje | 6 |  | | | | | |
+| Pokretanje | 5 |  | | | | | |
+| Sastanci | 7 |  | | 5 | 5 | | |
 
 
 # Dijagram pregleda promjena 
@@ -86,7 +86,7 @@ na stavku Contributors.
 
    2.) Organizacija vremena
 
-   3.) Pravedna raspodijela poslova
+   3.) Pravedna raspodjela poslova
 
    4.) Međusobna komunikacija i surađivanje
 
@@ -96,6 +96,6 @@ na stavku Contributors.
 
    2.) Postavljanje rokova za svaku komponentu projekta
 
-   3.) Dodjeljivanje zadataka u skladu s vještinama i već stjeknutim znanjem svakog člana
+   3.) Dodjeljivanje zadataka u skladu s vještinama i već stijeknutim znanjem svakog člana
 
    4.) Kreiranje WhatsApp grupe za lakšu komunikaciju, povremeni sastanci za kvalitetnije dogovore
