@@ -21,3 +21,5 @@
 | 7.1 | Dodane i opisane tehnologije za implementaciju aplikacije | Matko Balala | 23.01.2026. |
 | 9.1 | Napisan zaključak i prijedlozi za budući rad | Marko Fuček | 23.1.2026. |
 | 6.3 | Ispitivanje sustava | Nikola Lip-Nojković | 23.1.2026. |
+| 6.2 | Ispitivanje sustava | Fran Račić | 23.1.2026. |
+| 6.1 | Ispitivanje sustava | Lovro Priselec |  23.1.2026. |
